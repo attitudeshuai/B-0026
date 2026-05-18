@@ -22,7 +22,7 @@
       "explorer/context": [
         {
           "command": "extension.packageToPatchJar",
-          "when": "explorerResourceIsFolder",
+          "when": "explorerResourceIsFile",
           "group": "packaging"
         }
       ]
