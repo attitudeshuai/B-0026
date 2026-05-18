@@ -15,7 +15,7 @@ export function activate(context: vscode.ExtensionContext) {
 
         const folderPath = folderUri.fsPath;
         const folderName = path.basename(folderPath);
-        const parentDir = path.dirname(folderPath);
+        const parentDir = folderPath;
 
         vscode.window.showInformationMessage(`准备打包文件夹: ${folderName}`);
 
