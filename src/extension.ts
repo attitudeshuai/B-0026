@@ -8,7 +8,7 @@ export function activate(context: vscode.ExtensionContext) {
 
     let disposable = vscode.commands.registerCommand('extension.packageToPatchJar', (folderUri: vscode.Uri) => {
         // 1. Get the path of the right-clicked folder
-        if (folderUri && folderUri.fsPath) {
+        if (!folderUri || !folderUri.fsPath) {
              vscode.window.showErrorMessage('请右键点击一个文件夹使用此命令。');
              return;
         }
